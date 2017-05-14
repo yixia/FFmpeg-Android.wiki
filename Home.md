@@ -1,1 +1,1 @@
-Welcome to the FFmpeg-Android wiki!
+这个编译出来，文件好小而且解码函数出错啊
